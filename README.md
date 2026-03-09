@@ -1,7 +1,5 @@
 # 🎥 AI-Video-Transcriber - Transcribe Videos Easily and Quickly
 
-[![Download Now](https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip%20Now-Release-blue)](https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip)
-
 ## 📋 Description
 
 AI-Video-Transcriber is an intelligent, open-source tool that automatically transcribes video and audio files using advanced artificial intelligence. It supports multiple languages and provides accurate speech recognition, delivering easy-to-read text transcripts for content creators, educators, and businesses.
@@ -10,7 +8,7 @@ AI-Video-Transcriber is an intelligent, open-source tool that automatically tran
 
 To get started with AI-Video-Transcriber, follow these steps. You do not need any programming knowledge.
 
-### Step 1: Prepare Your System
+### Prepare Your System
 
 Make sure your computer meets the following requirements:
 
@@ -18,49 +16,6 @@ Make sure your computer meets the following requirements:
 - Memory: At least 4 GB of RAM.
 - Storage: Minimum 100 MB of available space.
 - Internet Connection: Required for downloading files and updates.
-
-### Step 2: Download the Application
-
-To download AI-Video-Transcriber, visit the Releases page.
-
-[Visit this page to download](https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip)
-
-### Step 3: Choose the Correct Version
-
-On the Releases page, you will see several files listed. Look for the most recent version. The files usually have names like:
-
-- https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip (for Windows)
-- https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip (for macOS)
-- https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip (for Linux)
-
-### Step 4: Download the File
-
-Click on the file name for your system. The download will automatically start.
-
-### Step 5: Install the Application
-
-#### For Windows Users:
-
-1. Locate the downloaded file (usually in your Downloads folder).
-2. Double-click on the `https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip` file.
-3. Follow the on-screen instructions to complete the installation.
-
-#### For macOS Users:
-
-1. Open the downloaded `.dmg` file.
-2. Drag the AI-Video-Transcriber icon to your Applications folder.
-3. Eject the `.dmg` after copying.
-
-#### For Linux Users:
-
-1. Open a terminal.
-2. Navigate to your Downloads directory.
-3. Use the command `tar -xzf https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip` to extract the files.
-4. Navigate into the extracted folder and run `https://raw.githubusercontent.com/juliesetrum/AI-Video-Transcriber/main/backend/A-Video-Transcriber-1.5.zip` to install.
-
-### Step 6: Launch the Application
-
-After installation, locate the application in your start menu or applications folder. Click it to launch the program.
 
 ## 📤 Using AI-Video-Transcriber
 
